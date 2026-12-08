@@ -15,8 +15,8 @@ I'm an Interactive Media & Immersive Technology graduate passionate about creati
 ### Tools & Technologies
 
 - **Design:** Figma, Adobe Creative Suite
-- **Development:** Python, HTML, CSS, Git
-- **Areas of Interest:** UI/UX, Frontend Development, Machine Learning
+- **Development:** Python, HTML, CSS, 
+- **Areas of Interest:** UI/UX, Frontend Development, Video Editing
 
 ### Featured Projects
 
@@ -24,6 +24,6 @@ I'm an Interactive Media & Immersive Technology graduate passionate about creati
 
 ### Let's Connect
 
-- [LinkedIn](https://www.linkedin.com/)
+- [LinkedIn](https://www.linkedin.com/in/sifaogana)
 - [GitHub](https://github.com/Sifa04)
 
