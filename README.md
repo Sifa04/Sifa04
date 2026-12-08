@@ -1,16 +1,29 @@
-## Hi there 👋
 
-<!--
-**Sifa04/Sifa04** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Sifa Joshua Ogana 👋
 
-Here are some ideas to get you started:
+### Creative Technologist | UI/UX Designer | Digital Creator
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm an Interactive Media & Immersive Technology graduate passionate about creating intuitive digital experiences and exploring the intersection of design and technology.
+
+### What I Do
+
+- 🎨 UI/UX and Product Design
+- 💻 Web and Digital Experiences
+- 🤖 Artificial Intelligence and Machine Learning
+- 🎬 Multimedia and Visual Communication
+
+### Tools & Technologies
+
+- **Design:** Figma, Adobe Creative Suite
+- **Development:** Python, HTML, CSS, Git
+- **Areas of Interest:** UI/UX, Frontend Development, Machine Learning
+
+### Featured Projects
+
+*Selected projects and case studies coming soon.*
+
+### Let's Connect
+
+- [LinkedIn](https://www.linkedin.com/)
+- [GitHub](https://github.com/Sifa04)
+
